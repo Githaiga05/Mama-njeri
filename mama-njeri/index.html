@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mama Njeri's Kitchen: home-style Kenyan meals. View our menu, place an order and register as a customer.">
+  <title>Mama Njeri's Kitchen | Menu and Registration</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <h1>Mama Njeri's Kitchen</h1>
+      <p class="tagline">Home-style Kenyan meals, cooked fresh every day</p>
+      <nav aria-label="Page sections">
+        <ul>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#order">Order</a></li>
+          <li><a href="#register">Register</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section id="menu" aria-labelledby="menu-title">
+      <h2 id="menu-title">Our Menu</h2>
+      <div class="table-wrapper">
+        <table>
+          <caption>Today's dishes and prices (KES)</caption>
+          <thead>
+            <tr>
+              <th scope="col">Dish</th>
+              <th scope="col">Price</th>
+              <th scope="col">Sample image</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Pilau</th>
+              <td class="price">KSh 350</td>
+              <td><img src="images/pilau.jpg" alt="A plate of spiced pilau rice" width="100" height="100"></td>
+            </tr>
+            <tr>
+              <th scope="row">Ugali &amp; Sukuma</th>
+              <td class="price">KSh 250</td>
+              <td><img src="images/ugali-sukuma.jpg" alt="Ugali served with sukuma wiki greens" width="100" height="100"></td>
+            </tr>
+            <tr>
+              <th scope="row">Chapati (2 pieces)</th>
+              <td class="price">KSh 100</td>
+              <td><img src="images/chapati.jpg" alt="Two soft chapatis" width="100" height="100"></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="order" aria-labelledby="order-title">
+      <h2 id="order-title">Place an Order</h2>
+      <form action="#" method="post" class="card">
+        <div class="form-group">
+          <label for="dish">Select a dish</label>
+          <select id="dish" name="dish" required>
+            <option value="">Choose a dish</option>
+            <option value="pilau">Pilau (KSh 350)</option>
+            <option value="ugali-sukuma">Ugali &amp; Sukuma (KSh 250)</option>
+            <option value="chapati">Chapati, 2 pieces (KSh 100)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="quantity">Quantity</label>
+          <input type="number" id="quantity" name="quantity" min="1" max="20" value="1" required>
+        </div>
+        <button type="submit" class="btn">Order Now</button>
+      </form>
+    </section>
+
+    <section id="register" aria-labelledby="register-title">
+      <h2 id="register-title">Customer Registration</h2>
+      <form action="#" method="post" class="card">
+        <fieldset>
+          <legend>Personal Information</legend>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="firstname">First name</label>
+              <input type="text" id="firstname" name="firstname" autocomplete="given-name" required>
+            </div>
+            <div class="form-group">
+              <label for="lastname">Last name</label>
+              <input type="text" id="lastname" name="lastname" autocomplete="family-name" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+254 700 000 000" autocomplete="tel" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="gender">Gender</label>
+              <select id="gender" name="gender" required>
+                <option value="">Select</option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="dob">Date of birth</label>
+              <input type="date" id="dob" name="dob" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" autocomplete="username" required>
+          </div>
+        </fieldset>
+
+        <button type="submit" class="btn">Submit</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Mama Njeri's Kitchen. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
